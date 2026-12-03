@@ -1,0 +1,8 @@
+# downloaded benchmark files and the generated large datasets (rebuild with make data)
+data/raw/*
+!data/raw/README.md
+datasets/large/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

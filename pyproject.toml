@@ -1,0 +1,8 @@
+[project]
+name = "rag-chunking-strategies"
+version = "0.1.0"
+description = "Learn and evaluate RAG chunking strategies on public QA benchmarks"
+requires-python = ">=3.11"
+dependencies = [
+    "pyarrow>=17",
+]
