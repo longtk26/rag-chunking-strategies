@@ -23,6 +23,7 @@ make fe-install && make fe   # results UI on http://localhost:3100 (second termi
 |---|---|
 | [docs/chunking-guide.md](docs/chunking-guide.md) | The strategy pattern, the chunk contract, and how to build each strategy with LangChain |
 | [docs/evaluation.md](docs/evaluation.md) | Running evaluations (`make sanity`, `make eval`, `make sweep` in `be/`) and how to tell a result is OK |
+| [docs/reading-results.md](docs/reading-results.md) | What each leaderboard metric, the retriever and k mean, and how to choose a strategy from them |
 | [fe/README.md](fe/README.md) | What each page of the UI shows |
 
 ## Datasets

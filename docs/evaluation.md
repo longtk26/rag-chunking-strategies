@@ -1,5 +1,7 @@
 # Evaluation: how to run it and how to know a result is OK
 
+For what each metric, the retriever and k mean, and how to choose a strategy from the results, see [reading-results.md](reading-results.md).
+
 ## What a run does
 
 ```

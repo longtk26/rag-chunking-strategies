@@ -14,6 +14,7 @@ A learning project for RAG chunking strategies. Each strategy gets a dataset bui
 | `fe/` | Next.js 16 results UI |
 | `docs/chunking-guide.md` | The strategy pattern, the chunk contract, and how to build each strategy with LangChain |
 | `docs/evaluation.md` | How to run evaluations and how to tell a result is OK |
+| `docs/reading-results.md` | What each metric, the retriever and k mean; how to choose a strategy from the results |
 | `.agents/skills/` | Project skills: `fastapi-skills` (backend) and `nextjs-skills` (frontend) |
 
 ## Commands
@@ -68,7 +69,7 @@ Use `pnpm` / `pnpx` only, never `npm`, `npx` or `yarn`. Use `uv` for Python in t
   - standalone types take a `T` prefix (props types don't), `type` over `interface`, no `import * as React`.
 - **Next.js 16 has breaking changes.** Check `fe/node_modules/next/dist/docs/` before using a Next.js API. Cache Components is on: views that read `useParams` / `useSearchParams` / `usePathname` sit inside `<Suspense>`.
 - **The API contract.** When an endpoint changes in `be/`, update `fe/src/types/api.ts` and the feature's `api/` function together.
-- **Docs.** When a strategy, metric or endpoint changes, update `docs/chunking-guide.md` or `docs/evaluation.md`.
+- **Docs.** When a strategy, metric or endpoint changes, update `docs/chunking-guide.md`, `docs/evaluation.md` or `docs/reading-results.md`.
 
 ## Machine and services
 
