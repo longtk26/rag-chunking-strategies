@@ -1,0 +1,22 @@
+# Postgres for eval runs. Port 5434 so it never collides with another local Postgres.
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: rag-chunking-db
+    environment:
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag
+      POSTGRES_DB: rag_chunking
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - rag_chunking_db:/var/lib/postgresql/data
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag -d rag_chunking"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  rag_chunking_db:

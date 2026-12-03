@@ -1,0 +1,19 @@
+fastapi[standard]==0.124.4
+pydantic-settings==2.12.0
+sqlmodel==0.0.27
+python-dotenv==1.2.1
+psycopg2-binary==2.9.11
+alembic==1.17.2
+slowapi==0.1.9
+numpy>=2.1
+scipy>=1.14
+# semantic chunking + dense retrieval (local ONNX embeddings)
+fastembed>=0.7
+# proposition + contextual chunking (Claude)
+anthropic>=0.60
+# LangChain versions of the strategies (learn the framework next to the from-scratch versions)
+langchain-core>=1.8
+langchain-text-splitters>=1.2
+langchain-community>=0.4
+langchain-experimental>=0.4   # SemanticChunker (LangChain is sunsetting this package)
+langchain-anthropic>=1.7
